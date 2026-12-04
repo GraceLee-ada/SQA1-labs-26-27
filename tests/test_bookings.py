@@ -1,6 +1,8 @@
 # Tests generated with an AI coding assistant.
 from app.models import Booking
-from conftest import login
+from conftest import login, make_user
+import pytest
+
 
 
 def test_book_event(client, alice, event):
